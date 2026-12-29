@@ -1,10 +1,5 @@
 {
   "buildCommand": "npm run vercel-build",
   "framework": "nextjs",
-  "crons": [
-    {
-      "path": "/api/status-watch",
-      "schedule": "*/10 * * * *"
-    }
-  ]
+  "crons": []
 }
